@@ -1,0 +1,22 @@
+# IDE
+.idea/
+.vscode/
+
+# Node/React
+node_modules/
+
+# Java/Spring
+target/
+
+# Environnement
+.env
+
+# VS Code
+.vscode/
+
+# Fichiers PDF volumineux
+*.pdf
+
+# Images générées
+src/main/resources/static/images/*
+src/main/resources/static/invoices/*
